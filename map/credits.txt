@@ -1,0 +1,7 @@
+Greater Cairo map data (ODbL 1.0)
+© OpenStreetMap contributors https://www.openstreetmap.org/copyright
+Overture Maps Foundation https://overturemaps.org/attribution/
+Microsoft ML Buildings and Google Open Buildings via Overture Maps.
+https://opendatacommons.org/licenses/odbl/1-0/
+Building floor estimates adapted from Google Research Open Buildings 2.5D Temporal V1 (2023), ODbL 1.0. Contains modified Copernicus Sentinel-2 data.
+https://sites.research.google/gr/open-buildings/temporal/

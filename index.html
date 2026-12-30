@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <link rel="preload" as="fetch" href="./map/city.json" crossorigin="anonymous">
+
+    <meta charset="utf-8" />
+    <title>زحمة | لعبة تاكسي القاهرة</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content" />
+    <meta
+      name="description"
+      content="لعبة تاكسي في زحمة القاهرة الحقيقية: وسط البلد، مدينة نصر، التجمع، مدينتي، الشروق وأكتوبر. من المتصفح على طول. Drive a taxi through real Cairo traffic, free in your browser."
+    />
+    <meta name="theme-color" content="#15171c" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icon.svg" />
+    <link rel="apple-touch-icon" href="icon-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <script type="module" crossorigin src="./assets/index-C-0DuMs8.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/driver-DFdMvLSm.js">
+    <link rel="modulepreload" crossorigin href="./assets/three-core-CmX9Sxvq.js">
+    <link rel="modulepreload" crossorigin href="./assets/three-CXpPAgSb.js">
+    <link rel="modulepreload" crossorigin href="./assets/audio-DYrNOLT3.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BdUpwBN5.css">
+    <link rel="preload" as="font" type="font/woff2" href="./assets/rakkas-arabic-400-normal-DsBHlFNZ.woff2" crossorigin="anonymous">
+    <link rel="preload" as="font" type="font/woff2" href="./assets/rakkas-latin-400-normal-DI7vejcc.woff2" crossorigin="anonymous">
+    <link rel="preload" as="font" type="font/woff2" href="./assets/readex-pro-arabic-wght-normal-LoHbcz4b.woff2" crossorigin="anonymous">
+    <link rel="preload" as="font" type="font/woff2" href="./assets/readex-pro-latin-wght-normal-_T8xJVRT.woff2" crossorigin="anonymous">
+  </head>
+  <body style="background: #14161b">
+    <div
+      id="starter"
+      style="
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        gap: 16px;
+        color: #f28a1c;
+        background: #14161b;
+        font: 700 clamp(34px, 10vmin, 76px)/1.2 system-ui;
+        z-index: 1;
+      "
+    >
+      <span>زحمة <bdi>ZAHMA</bdi></span>
+      <div
+        style="width: 100%; height: 10px; background: repeating-linear-gradient(90deg, #f5b82e 0 20px, #2b2f38 20px 32px)"
+      ></div>
+    </div>
+    <canvas id="gl" aria-label="زحمة"></canvas>
+    <div id="ui"></div>
+    <noscript
+      ><style>#starter{display:none!important}</style
+      >اللعبة محتاجة جافاسكريبت. This game needs JavaScript.</noscript
+    >
+  </body>
+</html>
