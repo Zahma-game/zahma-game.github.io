@@ -1,0 +1,1 @@
+var e=(e,t,n={})=>void document.dispatchEvent(new CustomEvent(`cairo:court`,{detail:{...n,kind:e,place:t}}));export{e as t};
