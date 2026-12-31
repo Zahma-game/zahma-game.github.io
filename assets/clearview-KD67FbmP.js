@@ -1,0 +1,1 @@
+function e(e,t,n,r=1.1){let i=n.x-t.x,a=n.z-t.z,o=i*i+a*a||1,s=[];for(let n of[...e.peds.ps]){let c=Math.max(-.1,Math.min(1,((n.x-t.x)*i+(n.z-t.z)*a)/o)),l=n.x-t.x-i*c,u=n.z-t.z-a*c;l*l+u*u>r*r||(n.keep?(n.y-=60,s.push(n)):e.peds.remove(n))}return()=>{for(let e of s.splice(0))e.y+=60}}export{e as t};
