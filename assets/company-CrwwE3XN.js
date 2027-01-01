@@ -1,0 +1,1 @@
+var e={kin:[],guests:[],id:``,name:[``,``],me:``,over:!1,busy:0};export{e as t};
