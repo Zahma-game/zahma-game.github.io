@@ -1,0 +1,1 @@
+export{E as crunch}from"./ahwa-iYfcW-UK.js";
