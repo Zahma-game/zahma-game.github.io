@@ -1,0 +1,1 @@
+import{x as e}from"./landmarks-CObAG6wd.js";var t=[[`dream`,31.05836,29.9657,`دريم بارك`,`Dream Park`,0,-1],[`gero`,31.47765,30.17345,`جيرولاند`,`Geroland`,-1,0]].map(([t,n,r,i,a,o,s])=>{let[c,l]=e(n,r);return{id:t,lon:n,lat:r,ar:i,en:a,x:c,z:l,nx:o,nz:s,door:{x:c+o*2.4,z:l+s*2.4}}});export{t};
