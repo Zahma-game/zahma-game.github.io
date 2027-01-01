@@ -1,0 +1,1 @@
+function e(e,t,n){let r=!1;for(let i=0,a=e.length-2;i<e.length;a=i,i+=2)e[i+1]>n!=e[a+1]>n&&t<e[i]+(e[a]-e[i])*(n-e[i+1])/(e[a+1]-e[i+1])&&(r=!r);return r}function t(t,n,r){let i=t.g.tiles.get(Math.floor(n/1024)+`_`+Math.floor(r/1024));if(i){e:for(let t of i.t.areas)if(t.k===1&&e(t.r[0],n,r)){for(let i=1;i<t.r.length;i++)if(e(t.r[i],n,r))continue e;return!0}}return!1}export{t};

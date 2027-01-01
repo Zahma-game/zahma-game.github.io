@@ -1,0 +1,1 @@
+function e(e,t){return t>13e3&&(e===5||e===6||e===8)}function t(e){let t=0;for(let n=0,r=e.length-2;n<e.length;r=n,n+=2)t+=e[r]*e[n+1]-e[n]*e[r+1];return t}function n(e,t,n){return e.fl}export{n,t as r,e as t};
