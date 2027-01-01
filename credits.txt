@@ -53,6 +53,11 @@ All CC0 1.0. "Casino Audio" and "RPG Audio" by Kenney (kenney.nl);
 "100 CC0 SFX" from opengameart.org; tennis ball, dice, glasses, glass door,
 spoon, water, cat and applause by Joseph Sardin, https://bigsoundbank.com/
 
+FIST FIGHT SOUNDS
+All CC0 1.0, from opengameart.org: "Hits/Punches" by Independent.nu,
+"Punches" by qubodup,
+"75 CC0 breaking, falling, hit SFX" by rubberduck.
+
 VOICES
 Invented people. No real person's voice was copied: each voice was made up from
 a written description and recorded ahead with VoxCPM2 (Apache 2.0).
