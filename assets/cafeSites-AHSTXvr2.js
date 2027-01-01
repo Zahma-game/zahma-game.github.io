@@ -1,0 +1,1 @@
+var e=[{id:`riche`,name:[`مقهى ريش`,`Café Riche`],x:242.1,z:-284.1},{id:`horreya`,name:[`قهوة الحرية`,`El Horreya Café`],x:465.6,z:-90.6}],t={x:1.74,z:-3.16};export{t as n,e as t};
